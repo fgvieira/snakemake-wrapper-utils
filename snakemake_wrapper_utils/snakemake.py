@@ -156,6 +156,8 @@ def common_prefix(strings):
 
     if not strings:
         return ""
+    strings = list(map(str, strings))
+
     a, b = min(strings), max(strings)
     i = 0
     while i < len(a) and a[i] == b[i]:
